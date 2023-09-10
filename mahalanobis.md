@@ -1,4 +1,4 @@
-[mahalanobis](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/base_functions/mahalanobis.m)
+[mahalanobis](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/base_functions/mahalanobis.m)
 
 Description: nan
 
@@ -8,4 +8,4 @@ Known bugs: nan
 
 Typical next steps: nan
 
-Tags: [Multivariate-Statistics](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Multivariate-Statistics)
+Tags: [Multivariate-Statistics](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Multivariate-Statistics)

@@ -1,4 +1,4 @@
-[reportParams](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/reportParams.m)
+[reportParams](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/reportParams.m)
 
 Description: Stores all the parameters input in a MATLAB workflow.
 
@@ -8,4 +8,4 @@ Known bugs: nan
 
 Typical next steps: nan
 
-Tags: [Utilities](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Utilities)
+Tags: [Utilities](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Utilities)

@@ -1,4 +1,4 @@
-[offsetPlot](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/base_functions/offsetPlot.m)
+[offsetPlot](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/base_functions/offsetPlot.m)
 
 Description: Offset a plot.
 
@@ -8,4 +8,4 @@ Known bugs: nan
 
 Typical next steps: nan
 
-Tags: [General-Plotting](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting)
+Tags: [General-Plotting](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting)

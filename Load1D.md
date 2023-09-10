@@ -1,4 +1,4 @@
-[Load1D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/Load1D.m)
+[Load1D](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/Load1D.m)
 
 Loads Bruker NMR data files into Matlab.
 
@@ -10,6 +10,6 @@ Known bugs:
 Pre-9NOV2018 bugs not included as these were addressed.
 
 Typical next steps:
-[Setup1D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Setup1D)
+[Setup1D](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Setup1D)
 
-Tags: [Importing-Data](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Importing-Data) [1D-Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing)
+Tags: [Importing-Data](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Importing-Data) [1D-Processing](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing)

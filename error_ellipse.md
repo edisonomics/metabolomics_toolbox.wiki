@@ -1,4 +1,4 @@
-[error_ellipse](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/base_functions/error_ellipse.m)
+[error_ellipse](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/base_functions/error_ellipse.m)
 
 Description: plot an error ellipse, or ellipsoid, defining confidence region
 
@@ -8,4 +8,4 @@ Known bugs: nan
 
 Typical next steps: nan
 
-Tags: [General-Plotting](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting), [Multivariate-Statistics](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Multivariate-Statistics), [Group-Separation](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Group-Separation)
+Tags: [General-Plotting](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting), [Multivariate-Statistics](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Multivariate-Statistics), [Group-Separation](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Group-Separation)

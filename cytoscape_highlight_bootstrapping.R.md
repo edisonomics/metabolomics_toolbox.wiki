@@ -1,4 +1,4 @@
-[cytoscape_highlight_bootstrapping.R](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/net_ana/scripts/cytoscape_highlight_bootstrapping.R)
+[cytoscape_highlight_bootstrapping.R](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/net_ana/scripts/cytoscape_highlight_bootstrapping.R)
 
 Description: script to highlight consistent edges based on bootstrapping results.
 
@@ -8,4 +8,4 @@ Known bugs: nan
 
 Typical next steps: nan
 
-Tags: [Group-Separation](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Group-Separation), [Utilities](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Utilities), [General-Plotting](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting), [Network_time_dynamics](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Network_time_dynamics)
+Tags: [Group-Separation](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Group-Separation), [Utilities](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Utilities), [General-Plotting](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting), [Network_time_dynamics](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Network_time_dynamics)

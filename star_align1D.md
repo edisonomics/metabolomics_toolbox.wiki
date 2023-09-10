@@ -1,4 +1,4 @@
-[star_align1D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/9d483d686c1ff8401f46225f75634be88803fed6/metabolomics_toolbox/code/star_align1D.m)
+[star_align1D](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/9d483d686c1ff8401f46225f75634be88803fed6/metabolomics_toolbox/code/star_align1D.m)
 
 Calculates star alignment to a representative spectrum using alignment method of your choice - default is PAFFT.
 alignment_method: string, either 'CCOW','PARCCOW','ICOSHIFT','RAFFT', or 'PAFFT'
@@ -16,6 +16,6 @@ Typical next steps:
 look at the spectra
 
 Tags:
-[Alignment](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Alignment), [CCOW](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/CCOW), [PARCCOW](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/PARCCOW), [PAFFT](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/PAFFT), [RAFFT](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/RAFFT), [1D-Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing)
+[Alignment](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Alignment), [CCOW](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/CCOW), [PARCCOW](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/PARCCOW), [PAFFT](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/PAFFT), [RAFFT](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/RAFFT), [1D-Processing](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing)
 
 References:

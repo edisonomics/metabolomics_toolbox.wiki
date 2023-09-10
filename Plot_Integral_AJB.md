@@ -1,4 +1,4 @@
-[Plot_Integral_AJB](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/msystems_ridA_functions/Plot_Integral_AJB.m)
+[Plot_Integral_AJB](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/msystems_ridA_functions/Plot_Integral_AJB.m)
 
 Description: This function is automatically called by the 'integrate' function Generates a series of matlab figures showing plots for all designated spectral peaks for
 all samples used when calling the 'integrate' function. Figures are seperated according to whether they show wild-type sample data or mutant
@@ -11,6 +11,6 @@ Graphical Representation:
 
 Known bugs: nan
 
-Typical next steps: [Univariate-statistics](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Univariate-statistics), [Multivariate-Statistics](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Multivariate-Statistics)
+Typical next steps: [Univariate-statistics](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Univariate-statistics), [Multivariate-Statistics](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Multivariate-Statistics)
 
-Tags: [Feature-Selection-Extraction](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Feature-Selection-Extraction), [Univariate-Statistics](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Univariate-Statistics), [integrate](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/integrate), [Feature-Selection-Extraction](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Feature-Selection-Extraction), [msystems_ridA_functions](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/msystems_ridA_functions)
+Tags: [Feature-Selection-Extraction](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Feature-Selection-Extraction), [Univariate-Statistics](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Univariate-Statistics), [integrate](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/integrate), [Feature-Selection-Extraction](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Feature-Selection-Extraction), [msystems_ridA_functions](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/msystems_ridA_functions)

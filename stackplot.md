@@ -1,4 +1,4 @@
-[stackplot](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/base_functions/stackplot.m)
+[stackplot](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/base_functions/stackplot.m)
 
 Plots 'stacked' contour plot of 2D spectra. Allows colors to be defined for different spectra. 
 
@@ -8,6 +8,6 @@ Known bugs: Error if plot more than 100 spectra (if not providing Y)
 
 Typical next steps: 
 
-Tags: [Plotting-2D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-2D), [General-Plotting](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting)
+Tags: [Plotting-2D](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-2D), [General-Plotting](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting)
 
 References:

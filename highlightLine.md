@@ -1,4 +1,4 @@
-[highlightLine](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/base_functions/highlightLine.m)
+[highlightLine](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/base_functions/highlightLine.m)
 
 Allows the user to click a line in a plot to highlight it and display its index (row number) in the spectral matrix. Relies on highlightLineCallback. 
 
@@ -8,6 +8,6 @@ Typical next steps: Utilize the index to do something with that spectrum (e.g. r
 
 Known bugs: 
 
-Tags: [UI-Stuff](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/UI-Stuff), [Plotting-1D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-1D), [highlightLineCallback](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/highlightLineCallback)
+Tags: [UI-Stuff](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/UI-Stuff), [Plotting-1D](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-1D), [highlightLineCallback](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/highlightLineCallback)
 
 References: 
