@@ -1,4 +1,4 @@
-[MultiplePlot](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/base_functions/MultiplePlot.m)
+[MultiplePlot](https://github.com/edisonomics/metabolomics_toolbox/blob/master/metabolomics_toolbox/code/base_functions/MultiplePlot.m)
 
 Combine multiple graphics into one figure. Each one must be saved as a .fig file first.
 
@@ -8,4 +8,4 @@ Known bugs: none known
 
 Typical next steps: Export plot as .jpg or .pdf
 
-Tags: [Plotting-1D](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-1D)
+Tags: [Plotting-1D](https://github.com/edisonomics/metabolomics_toolbox/wiki/Plotting-1D)

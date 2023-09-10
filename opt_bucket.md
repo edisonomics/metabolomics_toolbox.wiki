@@ -1,16 +1,16 @@
-[opt_bucket](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/c526ecf466d1d111b1240947a88dcd3ab9a71f1e/metabolomics_toolbox/code/opt_bucket.m)
+[opt_bucket](https://github.com/edisonomics/metabolomics_toolbox/blob/c526ecf466d1d111b1240947a88dcd3ab9a71f1e/metabolomics_toolbox/code/opt_bucket.m)
 
 Automatically buckets 1D NMR peaks into features. 
 
 Known bugs:
 
 Typical next steps: 
-[Univariate-Statistics](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Univariate-Statistics)
-[Multivariate-Statistics](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Multivariate-Statistics)
-[Compound-ID](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Compound-ID)
-Also see: [opt_bucket Pipeline](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/opt_bucket-Extension-Pipeline)
+[Univariate-Statistics](https://github.com/edisonomics/metabolomics_toolbox/wiki/Univariate-Statistics)
+[Multivariate-Statistics](https://github.com/edisonomics/metabolomics_toolbox/wiki/Multivariate-Statistics)
+[Compound-ID](https://github.com/edisonomics/metabolomics_toolbox/wiki/Compound-ID)
+Also see: [opt_bucket Pipeline](https://github.com/edisonomics/metabolomics_toolbox/wiki/opt_bucket-Extension-Pipeline)
 
-Tags: [Feature-Selection-Extraction](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Feature-Selection-Extraction)
+Tags: [Feature-Selection-Extraction](https://github.com/edisonomics/metabolomics_toolbox/wiki/Feature-Selection-Extraction)
 
 References:
 

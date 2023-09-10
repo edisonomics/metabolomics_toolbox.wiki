@@ -1,4 +1,4 @@
-[Loadcomp2D](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/Edison_Lab_Shared_Metabolomics_UGA/metabolomics_toolbox/code/Loadcomp2D.m)
+[Loadcomp2D](https://github.com/edisonomics/metabolomics_toolbox/blob/master/Edison_Lab_Shared_Metabolomics_UGA/metabolomics_toolbox/code/Loadcomp2D.m)
 
 Description: Uses visspec(spectra) to load plots of spectra with linked axes.
 
@@ -8,4 +8,4 @@ Known bugs: nan
 
 Typical next steps: nan
 
-Tags: [Importing-Data](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Importing-Data)
+Tags: [Importing-Data](https://github.com/edisonomics/metabolomics_toolbox/wiki/Importing-Data)

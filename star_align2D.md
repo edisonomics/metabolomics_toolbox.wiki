@@ -1,4 +1,4 @@
-[star_align2D](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/c526ecf466d1d111b1240947a88dcd3ab9a71f1e/metabolomics_toolbox/code/base_functions/star_align2D.m)
+[star_align2D](https://github.com/edisonomics/metabolomics_toolbox/blob/c526ecf466d1d111b1240947a88dcd3ab9a71f1e/metabolomics_toolbox/code/base_functions/star_align2D.m)
 
 Star alignment against mean spectrum using local alignment function from HATS.
 
@@ -9,6 +9,6 @@ Not known.
 
 Typical next steps:
 
-Tags: [Alignment](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Alignment), [2D processing?](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/2D-Processing)
+Tags: [Alignment](https://github.com/edisonomics/metabolomics_toolbox/wiki/Alignment), [2D processing?](https://github.com/edisonomics/metabolomics_toolbox/wiki/2D-Processing)
 
 References:

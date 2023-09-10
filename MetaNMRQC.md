@@ -1,4 +1,4 @@
-[MetaNMRQC](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/Edison_Lab_Shared_Metabolomics_UGA/metabolomics_toolbox/code/MetaNMRQC.m)
+[MetaNMRQC](https://github.com/edisonomics/metabolomics_toolbox/blob/master/Edison_Lab_Shared_Metabolomics_UGA/metabolomics_toolbox/code/MetaNMRQC.m)
 
 Description: MATLAB code for MetaNMRQC.fig
 
@@ -8,4 +8,4 @@ Known bugs: nan
 
 Typical next steps: nan
 
-Tags: [Utilities](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Utilities), [Legacy](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Legacy)
+Tags: [Utilities](https://github.com/edisonomics/metabolomics_toolbox/wiki/Utilities), [Legacy](https://github.com/edisonomics/metabolomics_toolbox/wiki/Legacy)

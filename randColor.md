@@ -1,4 +1,4 @@
-[randColor](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/base_functions/randColor.m)
+[randColor](https://github.com/edisonomics/metabolomics_toolbox/blob/master/metabolomics_toolbox/code/base_functions/randColor.m)
 
 Description: Generate random colors.
 
@@ -8,4 +8,4 @@ Known bugs: nan
 
 Typical next steps: nan
 
-Tags: [General-Plotting](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting)
+Tags: [General-Plotting](https://github.com/edisonomics/metabolomics_toolbox/wiki/General-Plotting)

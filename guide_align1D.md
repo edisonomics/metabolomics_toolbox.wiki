@@ -1,5 +1,5 @@
 
-[guide_align1D](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/ac3fd36f94a4a84fc90563d4360dae4db95f59fe/metabolomics_toolbox/code/guide_align1D.m)
+[guide_align1D](https://github.com/edisonomics/metabolomics_toolbox/blob/ac3fd36f94a4a84fc90563d4360dae4db95f59fe/metabolomics_toolbox/code/guide_align1D.m)
   
 Calculates guided alignment using hierarchical clustering and an alignment method of your choice - default is PAFFT
 
@@ -11,9 +11,9 @@ Known bugs:
 
 25FEB2019: 'ICOSHIFT' produced an error.
 
-Typical next steps: [normalization](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Normalization)
+Typical next steps: [normalization](https://github.com/edisonomics/metabolomics_toolbox/wiki/Normalization)
 
-Tags: [Alignment](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Alignment) [star_align1D](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/star_align1D) [CCOW](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/CCOW) PARCCOW [PAFFT](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/PAFFT) [RAFFT](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/RAFFT) 
+Tags: [Alignment](https://github.com/edisonomics/metabolomics_toolbox/wiki/Alignment) [star_align1D](https://github.com/edisonomics/metabolomics_toolbox/wiki/star_align1D) [CCOW](https://github.com/edisonomics/metabolomics_toolbox/wiki/CCOW) PARCCOW [PAFFT](https://github.com/edisonomics/metabolomics_toolbox/wiki/PAFFT) [RAFFT](https://github.com/edisonomics/metabolomics_toolbox/wiki/RAFFT) 
 
 References:
 

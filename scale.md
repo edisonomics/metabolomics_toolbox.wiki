@@ -1,4 +1,4 @@
-[scale](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/c526ecf466d1d111b1240947a88dcd3ab9a71f1e/metabolomics_toolbox/code/base_functions/scale.m)
+[scale](https://github.com/edisonomics/metabolomics_toolbox/blob/c526ecf466d1d111b1240947a88dcd3ab9a71f1e/metabolomics_toolbox/code/base_functions/scale.m)
 
 XS=scale(X,method,offset)
 
@@ -9,9 +9,9 @@ Graphical representation: NA
 
 Known bugs: NA
 
-Typical next steps: [varcheck](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/varcheck)
+Typical next steps: [varcheck](https://github.com/edisonomics/metabolomics_toolbox/wiki/varcheck)
 
 Tags:
-[1D-Processing](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing)
+[1D-Processing](https://github.com/edisonomics/metabolomics_toolbox/wiki/1D-Processing)
 
 References:

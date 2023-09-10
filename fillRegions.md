@@ -1,4 +1,4 @@
-[fillRegions](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/mtj_gg_buckets/fillRegions.m)
+[fillRegions](https://github.com/edisonomics/metabolomics_toolbox/blob/master/metabolomics_toolbox/code/mtj_gg_buckets/fillRegions.m)
 
 Description: Generates a cell array containing indices that span each region of interest in a list provided. Also generates a list of the indices included as an ordered, concantenated vector, along with a vector containing the corresponding feature number for each element. To call for a list of buckets (ppm units), use matchPPMs to first convert the ROI boundaries to ppm vector indices.
 
@@ -6,6 +6,6 @@ Graphical Representation:
 
 Known bugs: none
 
-Typical next steps: [Utilities](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Utilities), [General-Plotting](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting)
+Typical next steps: [Utilities](https://github.com/edisonomics/metabolomics_toolbox/wiki/Utilities), [General-Plotting](https://github.com/edisonomics/metabolomics_toolbox/wiki/General-Plotting)
 
-Tags: [Utilities](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Utilities), [opt_bucket-Extension-Pipeline](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/opt_bucket-Extension-Pipeline)
+Tags: [Utilities](https://github.com/edisonomics/metabolomics_toolbox/wiki/Utilities), [opt_bucket-Extension-Pipeline](https://github.com/edisonomics/metabolomics_toolbox/wiki/opt_bucket-Extension-Pipeline)

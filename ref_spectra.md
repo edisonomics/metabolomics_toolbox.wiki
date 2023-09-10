@@ -1,4 +1,4 @@
-[ref_spectra](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/ref_spectra.m)
+[ref_spectra](https://github.com/edisonomics/metabolomics_toolbox/blob/master/metabolomics_toolbox/code/ref_spectra.m)
 
 This function provides options for referencing NMR spectra (e.g. to DSS or another chemical shift standard peak). Required 'spectra' structure data. 
 
@@ -10,6 +10,6 @@ Known bugs:
 none known
 
 Typical next steps:
-re-running ([Setup1D](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Setup1D)), [Remove ends](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/remove_ends), [Remove regions](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/remove_region)
+re-running ([Setup1D](https://github.com/edisonomics/metabolomics_toolbox/wiki/Setup1D)), [Remove ends](https://github.com/edisonomics/metabolomics_toolbox/wiki/remove_ends), [Remove regions](https://github.com/edisonomics/metabolomics_toolbox/wiki/remove_region)
 
-Tags: [1D-Processing](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing)
+Tags: [1D-Processing](https://github.com/edisonomics/metabolomics_toolbox/wiki/1D-Processing)

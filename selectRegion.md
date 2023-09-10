@@ -1,4 +1,4 @@
-[selectRegion](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/selectRegion.m)
+[selectRegion](https://github.com/edisonomics/metabolomics_toolbox/blob/master/metabolomics_toolbox/code/selectRegion.m)
 
 Description: Select a region from a plot and return the coordinates
 
@@ -8,4 +8,4 @@ Known bugs: nan
 
 Typical next steps: nan
 
-Tags: [Plotting-1D](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-1D)
+Tags: [Plotting-1D](https://github.com/edisonomics/metabolomics_toolbox/wiki/Plotting-1D)

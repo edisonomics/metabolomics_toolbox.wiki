@@ -1,4 +1,4 @@
-[ridgetrace_power2_ext](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/b1f19e127b11a71e71018a1b800a1d557bb09351/metabolomics_toolbox/code/ridge_tracking/ridgetracing_newmeth/ridgetrace_power2_ext.m)
+[ridgetrace_power2_ext](https://github.com/edisonomics/metabolomics_toolbox/blob/b1f19e127b11a71e71018a1b800a1d557bb09351/metabolomics_toolbox/code/ridge_tracking/ridgetracing_newmeth/ridgetrace_power2_ext.m)
 
 ridgetrace_power2_ext(mat,ppm,time,region,path,thredseg,maxaddon,varargin)
 
@@ -8,9 +8,9 @@ Graphical representation: there should be a graph here but it haven't be here
 
 Known bugs: None
 
-Typical next steps: analyze and plotting the tracked peaks. See example in this [script](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/b1f19e127b11a71e71018a1b800a1d557bb09351/metabolomics_toolbox/code/ridge_tracking/ridgetracing_paper_workflow/repeat.experimental.tracing.pre.m). E.g. [stackSpectra_paintRidges_3return](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/stackSpectra_paintRidges_3return)
+Typical next steps: analyze and plotting the tracked peaks. See example in this [script](https://github.com/edisonomics/metabolomics_toolbox/blob/b1f19e127b11a71e71018a1b800a1d557bb09351/metabolomics_toolbox/code/ridge_tracking/ridgetracing_paper_workflow/repeat.experimental.tracing.pre.m). E.g. [stackSpectra_paintRidges_3return](https://github.com/edisonomics/metabolomics_toolbox/wiki/stackSpectra_paintRidges_3return)
 
-Tags: [RidgeTracking](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/ridge-tracking)
+Tags: [RidgeTracking](https://github.com/edisonomics/metabolomics_toolbox/wiki/ridge-tracking)
 
 References:
 

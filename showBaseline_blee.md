@@ -1,4 +1,4 @@
-[showBaseline_blee](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/showBaseline_blee.m)
+[showBaseline_blee](https://github.com/edisonomics/metabolomics_toolbox/blob/master/metabolomics_toolbox/code/showBaseline_blee.m)
 
 Description: Function for playing with and vizualizing baseline corrections
 
@@ -8,4 +8,4 @@ Known bugs: nan
 
 Typical next steps: nan
 
-Tags: [1D-Processing](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing)
+Tags: [1D-Processing](https://github.com/edisonomics/metabolomics_toolbox/wiki/1D-Processing)

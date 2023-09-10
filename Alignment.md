@@ -1,27 +1,27 @@
 The exact locations of NMR peaks can change with various chemical factors and matrix effects, such as changes in pH or metal ion content. As such, peaks don't line up exactly. This complicates the quantification process. Fortunately, several methods exist for aligning the same peaks across different spectra, and we utilize several of these in our toolbox. They can be grouped into three categories of algorithms:
 
 
-[Star Methods](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/star_align1D)
+[Star Methods](https://github.com/edisonomics/metabolomics_toolbox/wiki/star_align1D)
 align to a reference spectrum, and include the following algorithms:
-[CCOW](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/CCOW), 
-[PAFFT](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/PAFFT), 
-[RAFFT](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/RAFFT),
-[ICOSHIFT](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/icoshift), and
+[CCOW](https://github.com/edisonomics/metabolomics_toolbox/wiki/CCOW), 
+[PAFFT](https://github.com/edisonomics/metabolomics_toolbox/wiki/PAFFT), 
+[RAFFT](https://github.com/edisonomics/metabolomics_toolbox/wiki/RAFFT),
+[ICOSHIFT](https://github.com/edisonomics/metabolomics_toolbox/wiki/icoshift), and
 PARCCOW (parallelized CCOW). 
 
-For 2D: [star_align2D](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/66c5e5ad8077ad49eabb36d83d9873c3f85584b0/metabolomics_toolbox/code/base_functions/star_align2D.m)
+For 2D: [star_align2D](https://github.com/edisonomics/metabolomics_toolbox/blob/66c5e5ad8077ad49eabb36d83d9873c3f85584b0/metabolomics_toolbox/code/base_functions/star_align2D.m)
 
-[HCA-based ([HATS](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/HATS)-like) Methods](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/guide_align1D)
+[HCA-based ([HATS](https://github.com/edisonomics/metabolomics_toolbox/wiki/HATS)-like) Methods](https://github.com/edisonomics/metabolomics_toolbox/wiki/guide_align1D)
 group the spectra by HCA and align the most similar ones first, combining groups as the algorithm proceeds. 
-[PAFFT](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/PAFFT), 
-[RAFFT](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/RAFFT), 
-[ICOSHIFT](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/icoshift), and
-[CCOW](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/CCOW). 
+[PAFFT](https://github.com/edisonomics/metabolomics_toolbox/wiki/PAFFT), 
+[RAFFT](https://github.com/edisonomics/metabolomics_toolbox/wiki/RAFFT), 
+[ICOSHIFT](https://github.com/edisonomics/metabolomics_toolbox/wiki/icoshift), and
+[CCOW](https://github.com/edisonomics/metabolomics_toolbox/wiki/CCOW). 
 
-For 2D: [HATS](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/HATS)
+For 2D: [HATS](https://github.com/edisonomics/metabolomics_toolbox/wiki/HATS)
 
 
-[Multi-Align Workflow (combined methods)](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/MultiAlign_workflow), only for 1D
+[Multi-Align Workflow (combined methods)](https://github.com/edisonomics/metabolomics_toolbox/wiki/MultiAlign_workflow), only for 1D
 
 Additional Refs: 
 

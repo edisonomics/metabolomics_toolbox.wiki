@@ -1,14 +1,14 @@
 Use different multivariate analyses to find statistically meaningful and separable groups.
 
 PCA
-[nipalsPCA](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/nipalsPCA)
+[nipalsPCA](https://github.com/edisonomics/metabolomics_toolbox/wiki/nipalsPCA)
 ...
 
 PLS-DA
-[plsCV](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/plsCV)
+[plsCV](https://github.com/edisonomics/metabolomics_toolbox/wiki/plsCV)
 
 OPLS-DA
 
-Visualize separation scores: [VisScores](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/VisScores), [VisScores_bl](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/VisScores_bl), [VisScoresLabel](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/VisScoresLabel)
+Visualize separation scores: [VisScores](https://github.com/edisonomics/metabolomics_toolbox/wiki/VisScores), [VisScores_bl](https://github.com/edisonomics/metabolomics_toolbox/wiki/VisScores_bl), [VisScoresLabel](https://github.com/edisonomics/metabolomics_toolbox/wiki/VisScoresLabel)
 
-Visualize loadings (The contributions of individual features towards the separation): [VisLoadings1D](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/VisLoadings1D), [VisLoadings1Dpeak](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/VisLoadings1Dpeak), [VisLoadings2D](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/VisLoadings2D)
+Visualize loadings (The contributions of individual features towards the separation): [VisLoadings1D](https://github.com/edisonomics/metabolomics_toolbox/wiki/VisLoadings1D), [VisLoadings1Dpeak](https://github.com/edisonomics/metabolomics_toolbox/wiki/VisLoadings1Dpeak), [VisLoadings2D](https://github.com/edisonomics/metabolomics_toolbox/wiki/VisLoadings2D)

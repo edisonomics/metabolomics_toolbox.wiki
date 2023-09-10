@@ -1,4 +1,4 @@
-[network_clust_annotation.R](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/net_ana/scripts/network_clust_annotation.R)
+[network_clust_annotation.R](https://github.com/edisonomics/metabolomics_toolbox/blob/master/metabolomics_toolbox/code/net_ana/scripts/network_clust_annotation.R)
 
 Description: script to match clusters with GISSMO and visualize.
 
@@ -8,4 +8,4 @@ Known bugs: nan
 
 Typical next steps: nan
 
-Tags: [Plotting-1D](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-1D), [Compound-ID](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Compound-ID), [Network_time_dynamics](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Network_time_dynamics)
+Tags: [Plotting-1D](https://github.com/edisonomics/metabolomics_toolbox/wiki/Plotting-1D), [Compound-ID](https://github.com/edisonomics/metabolomics_toolbox/wiki/Compound-ID), [Network_time_dynamics](https://github.com/edisonomics/metabolomics_toolbox/wiki/Network_time_dynamics)

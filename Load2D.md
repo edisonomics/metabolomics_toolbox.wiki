@@ -1,4 +1,4 @@
-[Load2D](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/530a1a828f2a5a3103f671d9241df6220ddc1ca3/metabolomics_toolbox/code/Load2D.m)
+[Load2D](https://github.com/edisonomics/metabolomics_toolbox/blob/530a1a828f2a5a3103f671d9241df6220ddc1ca3/metabolomics_toolbox/code/Load2D.m)
 
 Load Bruker NMR data from the processed 2rr file.
 
@@ -6,9 +6,9 @@ Graphical representation?
 
 Known bugs:
 
-Typical next steps: [vis2D](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/vis2D) [Setup2D](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Setup2D)
+Typical next steps: [vis2D](https://github.com/edisonomics/metabolomics_toolbox/wiki/vis2D) [Setup2D](https://github.com/edisonomics/metabolomics_toolbox/wiki/Setup2D)
 
-Tags: [Importing-Data](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Importing-Data) [2D-Processing](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/2D-Processing)
+Tags: [Importing-Data](https://github.com/edisonomics/metabolomics_toolbox/wiki/Importing-Data) [2D-Processing](https://github.com/edisonomics/metabolomics_toolbox/wiki/2D-Processing)
 
 References:
 

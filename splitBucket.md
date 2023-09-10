@@ -1,4 +1,4 @@
-[splitBucket](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/mtj_gg_buckets/splitBucket.m)
+[splitBucket](https://github.com/edisonomics/metabolomics_toolbox/blob/master/metabolomics_toolbox/code/mtj_gg_buckets/splitBucket.m)
 
 Description: Allows the user to split an existing bucket by clicking at the point where the bucket should be provided. Accessory function for refineBuckets .
 
@@ -8,4 +8,4 @@ Known bugs: none
 
 Typical next steps: nan
 
-Tags: [Feature-Selection-Extraction](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Feature-Selection-Extraction), [opt_bucket-Extension-Pipeline](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/opt_bucket-Extension-Pipeline), [opt_bucket-Extension-Pipeline](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/opt_bucket-Extension-Pipeline)
+Tags: [Feature-Selection-Extraction](https://github.com/edisonomics/metabolomics_toolbox/wiki/Feature-Selection-Extraction), [opt_bucket-Extension-Pipeline](https://github.com/edisonomics/metabolomics_toolbox/wiki/opt_bucket-Extension-Pipeline), [opt_bucket-Extension-Pipeline](https://github.com/edisonomics/metabolomics_toolbox/wiki/opt_bucket-Extension-Pipeline)

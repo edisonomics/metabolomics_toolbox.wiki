@@ -1,4 +1,4 @@
-[create_pseudo_peak](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/Biosorter-Analysis/Biosorter_Integration/create_pseudo_peak.m)
+[create_pseudo_peak](https://github.com/edisonomics/metabolomics_toolbox/blob/master/Biosorter-Analysis/Biosorter_Integration/create_pseudo_peak.m)
 
 Description: Creat pseudo-gaussian curves for discrete input data.
 
@@ -6,6 +6,6 @@ Graphical Representation:
 
 Known bugs: nan
 
-Typical next steps: [Concatenate-data-matrix](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Concatenate-data-matrix)
+Typical next steps: [Concatenate-data-matrix](https://github.com/edisonomics/metabolomics_toolbox/wiki/Concatenate-data-matrix)
 
-Tags: [Biosorter-Integration](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Biosorter-Integration), [Data-Integration](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Data-Integration), [Spectral-Simulation](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Spectral-Simulation), [Biosorter-Integration](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Biosorter-Integration)
+Tags: [Biosorter-Integration](https://github.com/edisonomics/metabolomics_toolbox/wiki/Biosorter-Integration), [Data-Integration](https://github.com/edisonomics/metabolomics_toolbox/wiki/Data-Integration), [Spectral-Simulation](https://github.com/edisonomics/metabolomics_toolbox/wiki/Spectral-Simulation), [Biosorter-Integration](https://github.com/edisonomics/metabolomics_toolbox/wiki/Biosorter-Integration)

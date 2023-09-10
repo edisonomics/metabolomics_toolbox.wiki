@@ -1,4 +1,4 @@
-[genPeaklist](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/genPeaklist.m)
+[genPeaklist](https://github.com/edisonomics/metabolomics_toolbox/blob/master/metabolomics_toolbox/code/genPeaklist.m)
 
 Description: nan
 
@@ -8,4 +8,4 @@ Known bugs: nan
 
 Typical next steps: nan
 
-Tags: [Utilities](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Utilities), [fdr_bh]()
+Tags: [Utilities](https://github.com/edisonomics/metabolomics_toolbox/wiki/Utilities), [fdr_bh]()

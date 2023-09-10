@@ -1,4 +1,4 @@
-[MWAS](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/base_functions/MWAS.m)
+[MWAS](https://github.com/edisonomics/metabolomics_toolbox/blob/master/metabolomics_toolbox/code/base_functions/MWAS.m)
 
 Description: Metabolome-wide association study design; t-test or logistic regression of spectral features against classes Y. Correction for multiple hypothesis testing using either Sidak or Bonferroni correction.
 
@@ -8,4 +8,4 @@ Known bugs: nan
 
 Typical next steps: nan
 
-Tags: [Multivariate-Statistics](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Multivariate-Statistics)
+Tags: [Multivariate-Statistics](https://github.com/edisonomics/metabolomics_toolbox/wiki/Multivariate-Statistics)

@@ -1,4 +1,4 @@
-[poly_mov_spec_syn](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/ridge_tracking/ridgetracing_newmeth/poly_mov_spec_syn.m)
+[poly_mov_spec_syn](https://github.com/edisonomics/metabolomics_toolbox/blob/master/metabolomics_toolbox/code/ridge_tracking/ridgetracing_newmeth/poly_mov_spec_syn.m)
 
 Description: this function will move a the peak of a single peak reference spectral according to a npower polynomial function. the polynomial will be ppmvec=f(timevec) with power npower
 
@@ -8,4 +8,4 @@ Known bugs: nan
 
 Typical next steps: nan
 
-Tags: [Ridge-Tracking](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Ridge-Tracking), [spectral-simulation](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/spectral-simulation)
+Tags: [Ridge-Tracking](https://github.com/edisonomics/metabolomics_toolbox/wiki/Ridge-Tracking), [spectral-simulation](https://github.com/edisonomics/metabolomics_toolbox/wiki/spectral-simulation)

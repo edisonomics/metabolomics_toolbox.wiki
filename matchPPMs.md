@@ -1,4 +1,4 @@
-[matchPPMs](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/mtj_gg_buckets/matchPPMs.m)
+[matchPPMs](https://github.com/edisonomics/metabolomics_toolbox/blob/master/metabolomics_toolbox/code/mtj_gg_buckets/matchPPMs.m)
 
 Description: duplicate (does it get caught?)
 
@@ -8,4 +8,4 @@ Known bugs: nan
 
 Typical next steps: nan
 
-Tags: [Utilities](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Utilities), [opt_bucket-Extension-Pipeline](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/opt_bucket-Extension-Pipeline)
+Tags: [Utilities](https://github.com/edisonomics/metabolomics_toolbox/wiki/Utilities), [opt_bucket-Extension-Pipeline](https://github.com/edisonomics/metabolomics_toolbox/wiki/opt_bucket-Extension-Pipeline)

@@ -1,75 +1,75 @@
-[addReasonableLegend](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/addReasonableLegend) 
+[addReasonableLegend](https://github.com/edisonomics/metabolomics_toolbox/wiki/addReasonableLegend) 
  
 
-[castToCells](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/castToCells) 
+[castToCells](https://github.com/edisonomics/metabolomics_toolbox/wiki/castToCells) 
  
 
-[combineBuckets](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/combineBuckets) 
+[combineBuckets](https://github.com/edisonomics/metabolomics_toolbox/wiki/combineBuckets) 
  
 
-[doToAllOpenFigs](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/doToAllOpenFigs) 
+[doToAllOpenFigs](https://github.com/edisonomics/metabolomics_toolbox/wiki/doToAllOpenFigs) 
  
 
-[fillRegions](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/fillRegions) 
+[fillRegions](https://github.com/edisonomics/metabolomics_toolbox/wiki/fillRegions) 
  
 
-[filterBins_peaks](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/filterBins_peaks) 
+[filterBins_peaks](https://github.com/edisonomics/metabolomics_toolbox/wiki/filterBins_peaks) 
  
 
-[findCurrentFile](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/findCurrentFile) 
+[findCurrentFile](https://github.com/edisonomics/metabolomics_toolbox/wiki/findCurrentFile) 
  
 
-[highlightROIs](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/highlightROIs) 
+[highlightROIs](https://github.com/edisonomics/metabolomics_toolbox/wiki/highlightROIs) 
  
 
-[matchPPMs](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/matchPPMs) 
+[matchPPMs](https://github.com/edisonomics/metabolomics_toolbox/wiki/matchPPMs) 
  
 
-[opt_bucket_noFigs](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/opt_bucket_noFigs) 
+[opt_bucket_noFigs](https://github.com/edisonomics/metabolomics_toolbox/wiki/opt_bucket_noFigs) 
  
 
-[optimize_optBucket](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/optimize_optBucket) 
+[optimize_optBucket](https://github.com/edisonomics/metabolomics_toolbox/wiki/optimize_optBucket) 
  
 
-[optOB_expandBuckets](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/optOB_expandBuckets) 
+[optOB_expandBuckets](https://github.com/edisonomics/metabolomics_toolbox/wiki/optOB_expandBuckets) 
  
 
-[plotBuckets](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/plotBuckets) 
+[plotBuckets](https://github.com/edisonomics/metabolomics_toolbox/wiki/plotBuckets) 
  
 
-[plotOptBucket_optResult](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/plotOptBucket_optResult) 
+[plotOptBucket_optResult](https://github.com/edisonomics/metabolomics_toolbox/wiki/plotOptBucket_optResult) 
  
 
-[redrawBucket](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/redrawBucket) 
+[redrawBucket](https://github.com/edisonomics/metabolomics_toolbox/wiki/redrawBucket) 
  
 
-[refineBuckets](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/refineBuckets) 
+[refineBuckets](https://github.com/edisonomics/metabolomics_toolbox/wiki/refineBuckets) 
  
 
-[removeRows](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/removeRows) 
+[removeRows](https://github.com/edisonomics/metabolomics_toolbox/wiki/removeRows) 
  
 
-[reorderFigures](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/reorderFigures) 
+[reorderFigures](https://github.com/edisonomics/metabolomics_toolbox/wiki/reorderFigures) 
  
 
-[reportParams](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/reportParams) 
+[reportParams](https://github.com/edisonomics/metabolomics_toolbox/wiki/reportParams) 
  
 
-[selectBucket](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/selectBucket) 
+[selectBucket](https://github.com/edisonomics/metabolomics_toolbox/wiki/selectBucket) 
  
 
-[selectBuckets](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/selectBuckets) 
+[selectBuckets](https://github.com/edisonomics/metabolomics_toolbox/wiki/selectBuckets) 
  
 
-[splitBucket](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/splitBucket) 
+[splitBucket](https://github.com/edisonomics/metabolomics_toolbox/wiki/splitBucket) 
  
 
-[HRMAS_nmr_processAndStoreData2](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/HRMAS_nmr_processAndStoreData2) 
+[HRMAS_nmr_processAndStoreData2](https://github.com/edisonomics/metabolomics_toolbox/wiki/HRMAS_nmr_processAndStoreData2) 
  
 
-[HRMAS_nmr_processAndStoreData3](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/HRMAS_nmr_processAndStoreData3) 
+[HRMAS_nmr_processAndStoreData3](https://github.com/edisonomics/metabolomics_toolbox/wiki/HRMAS_nmr_processAndStoreData3) 
  
 
-[redrawBuckets_exp](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/redrawBuckets_exp) 
+[redrawBuckets_exp](https://github.com/edisonomics/metabolomics_toolbox/wiki/redrawBuckets_exp) 
  
 

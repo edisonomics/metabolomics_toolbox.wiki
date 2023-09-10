@@ -1,4 +1,4 @@
-[nmrPipe2ASCII](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/base_functions/nmrPipe2ASCII.m)
+[nmrPipe2ASCII](https://github.com/edisonomics/metabolomics_toolbox/blob/master/metabolomics_toolbox/code/base_functions/nmrPipe2ASCII.m)
 
 Description: nan
 
@@ -8,4 +8,4 @@ Known bugs: nan
 
 Typical next steps: nan
 
-Tags: [Utilities](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Utilities), [Importing-Data](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Importing-Data)
+Tags: [Utilities](https://github.com/edisonomics/metabolomics_toolbox/wiki/Utilities), [Importing-Data](https://github.com/edisonomics/metabolomics_toolbox/wiki/Importing-Data)

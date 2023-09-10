@@ -21,7 +21,7 @@ Argument:
 
 Typical next steps: visualizing the spectra or testing your method on the spectra
 
-Tags: [spectral simulation](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/spectral-simulation)
+Tags: [spectral simulation](https://github.com/edisonomics/metabolomics_toolbox/wiki/spectral-simulation)
 
 References: 
 

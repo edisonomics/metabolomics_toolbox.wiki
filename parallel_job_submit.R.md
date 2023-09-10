@@ -1,4 +1,4 @@
-[parallel_job_submit.R](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/net_ana/scripts/network_simu_parallel_large_partial_mutipeak/parallel_job_submit.R)
+[parallel_job_submit.R](https://github.com/edisonomics/metabolomics_toolbox/blob/master/metabolomics_toolbox/code/net_ana/scripts/network_simu_parallel_large_partial_mutipeak/parallel_job_submit.R)
 
 Description: script for batch submitting running script. The specific shell will be HPC dependent.This is presented as one example of different simulation study
 
@@ -8,4 +8,4 @@ Known bugs: nan
 
 Typical next steps: nan
 
-Tags: [Utilities](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Utilities), [Network_time_dynamics](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Network_time_dynamics)
+Tags: [Utilities](https://github.com/edisonomics/metabolomics_toolbox/wiki/Utilities), [Network_time_dynamics](https://github.com/edisonomics/metabolomics_toolbox/wiki/Network_time_dynamics)

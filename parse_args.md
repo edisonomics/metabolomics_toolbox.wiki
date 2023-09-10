@@ -1,4 +1,4 @@
-[parse_args](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/base_functions/parse_args.m)
+[parse_args](https://github.com/edisonomics/metabolomics_toolbox/blob/master/metabolomics_toolbox/code/base_functions/parse_args.m)
 
 Description: Parse the provided arguments.
 
@@ -8,4 +8,4 @@ Known bugs: nan
 
 Typical next steps: nan
 
-Tags: [Utilities](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Utilities)
+Tags: [Utilities](https://github.com/edisonomics/metabolomics_toolbox/wiki/Utilities)

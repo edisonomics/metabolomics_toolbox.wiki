@@ -1,12 +1,12 @@
-[Baseline](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/base_functions/Baseline.m)
+[Baseline](https://github.com/edisonomics/metabolomics_toolbox/blob/master/metabolomics_toolbox/code/base_functions/Baseline.m)
 
-Calculate baseline for spectra. Called by [showBaseline](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/showBaseline) [CorrectBl](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/CorrectBl)
-[CorrectBlAuto](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/CorrectBlAuto) 
+Calculate baseline for spectra. Called by [showBaseline](https://github.com/edisonomics/metabolomics_toolbox/wiki/showBaseline) [CorrectBl](https://github.com/edisonomics/metabolomics_toolbox/wiki/CorrectBl)
+[CorrectBlAuto](https://github.com/edisonomics/metabolomics_toolbox/wiki/CorrectBlAuto) 
 
 Known bugs:
 
 Typical next steps: 
 
-Tags: [1D-Processing](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing) 
+Tags: [1D-Processing](https://github.com/edisonomics/metabolomics_toolbox/wiki/1D-Processing) 
 
 References:

@@ -1,4 +1,4 @@
-[PAFFT](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/c526ecf466d1d111b1240947a88dcd3ab9a71f1e/metabolomics_toolbox/code/base_functions/PAFFT.m)
+[PAFFT](https://github.com/edisonomics/metabolomics_toolbox/blob/c526ecf466d1d111b1240947a88dcd3ab9a71f1e/metabolomics_toolbox/code/base_functions/PAFFT.m)
 
 Alignment of spectral data to a reference using Fast Fourier Transform correlation theorem by segmentation alignment. 
 
@@ -11,7 +11,7 @@ Plot the spectra to inspect alignment, or use for MultiAlign Workflow
 
 Tags: 
 
-[Alignment](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/Alignment) [star_align1D](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/wiki/star_align1D) 
+[Alignment](https://github.com/edisonomics/metabolomics_toolbox/wiki/Alignment) [star_align1D](https://github.com/edisonomics/metabolomics_toolbox/wiki/star_align1D) 
 
 References:
 

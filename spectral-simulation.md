@@ -1,5 +1,5 @@
 We provide multiple ways of simulating spectra like those in experiments. For more information, please contact yue.wu@uga.edu
 
-1. Spectral sum based on GISSMO. This workflow provides an approach for simulating random or biological spectra, which can be used for method testing. For more information, look into [here](https://github.com/metabolomics_toolbox/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/spec_simulation/readme.md).
+1. Spectral sum based on GISSMO. This workflow provides an approach for simulating random or biological spectra, which can be used for method testing. For more information, look into [here](https://github.com/edisonomics/metabolomics_toolbox/blob/master/metabolomics_toolbox/code/spec_simulation/readme.md).
 
 2. 
