@@ -39,4 +39,4 @@ Broad Categories:
 
 Toolbox Map:
 
-![Metabolomics toolbox map](https://github.com/edisonomics/metabolomics_toolbox/blob/master/metabolomics_toolbox/images/Toolbox_MainWorkflows_FlowChart_v0.3-01.png)
+![Metabolomics toolbox map](https://github.com/edisonomics/metabolomics_toolbox/blob/master/metabolomics_toolbox/docs/images/Toolbox_MainWorkflows_FlowChart_v0.3-01.png)
