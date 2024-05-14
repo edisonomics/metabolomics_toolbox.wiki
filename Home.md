@@ -1,42 +1,19 @@
-Welcome to the Edison_Lab_Shared_Metabolomics_UGA wiki! 
+|Category|Available Functions|
+|-|-|
+|[Importing-Data](https://github.com/edisonomics/metabolomics_toolbox/wiki/Importing-Data)|`Load1D` `loadallft` `pipe2matlab` `mnova2matlab` `importMNova` `Setup1D` `Load2D`|
+|[1D-Processing](https://github.com/edisonomics/metabolomics_toolbox/wiki/1D-Processing)|`ref_spectra` `remove_ends`|
+|[2D-Processing](https://github.com/edisonomics/metabolomics_toolbox/wiki/2D-Processing)|`vis2D` `ref_spectra2D` `Setup2D` `stackplot` `segment2D` `HATS` `star_align2D`|
+|[Alignment](https://github.com/edisonomics/metabolomics_toolbox/wiki/Alignment)||
+|[Feature-Selection-Extraction](https://github.com/edisonomics/metabolomics_toolbox/wiki/Feature-Selection-Extraction)||
+|[Group-Separation](https://github.com/edisonomics/metabolomics_toolbox/wiki/Group-Separation)||
+|[Univariate-Statistics](https://github.com/edisonomics/metabolomics_toolbox/wiki/Univariate-Statistics)||
+|[Compound-ID](https://github.com/edisonomics/metabolomics_toolbox/wiki/Compound-ID)||
+|[General-Plotting](https://github.com/edisonomics/metabolomics_toolbox/wiki/General-Plotting)||
+|[Plotting-1D](https://github.com/edisonomics/metabolomics_toolbox/wiki/Plotting-1D)||
+|[Plotting-2D](https://github.com/edisonomics/metabolomics_toolbox/wiki/Plotting-2D)||
+|[UI-Stuff](https://github.com/edisonomics/metabolomics_toolbox/wiki/UI-Stuff)||
+|[Spectral simulation](https://github.com/edisonomics/metabolomics_toolbox/wiki/spectral-simulation)||
+|[Utilities](https://github.com/edisonomics/metabolomics_toolbox/wiki/Utilities)||
+|[Metabolomics toolbox map](https://github.com/edisonomics/metabolomics_toolbox/blob/master/metabolomics_toolbox/docs/images/)||
 
-In here you'll find brief notes about each of our functions and how they relate to each other, to go with a flow diagram of common workflows in the Edison Lab.
-
-The purpose of this site is to capture and clearly communicate institutional knowledge about relationships between our functions as they are combined into common workflows. We will also compile known issues and document changes to functions/common workflows in these pages. 
-
-Please note that this site is under construction, but we make it available in the meantime in case it's helpful to any toolbox users. We (the code_review group in the Edison lab) will do our best to keep the information up-to-date and correct, and we appreciate your patience.
-
-Happy coding!
-
-Broad Categories:
-* [Importing-Data](https://github.com/edisonomics/metabolomics_toolbox/wiki/Importing-Data)
-
-* [1D-Processing](https://github.com/edisonomics/metabolomics_toolbox/wiki/1D-Processing)
-
-* [2D-Processing](https://github.com/edisonomics/metabolomics_toolbox/wiki/2D-Processing)
-
-* [Alignment](https://github.com/edisonomics/metabolomics_toolbox/wiki/Alignment)
-
-* [Feature-Selection-Extraction](https://github.com/edisonomics/metabolomics_toolbox/wiki/Feature-Selection-Extraction)
-
-* [Group-Separation](https://github.com/edisonomics/metabolomics_toolbox/wiki/Group-Separation)
-
-* [Univariate-Statistics](https://github.com/edisonomics/metabolomics_toolbox/wiki/Univariate-Statistics)
-
-* [Compound-ID](https://github.com/edisonomics/metabolomics_toolbox/wiki/Compound-ID)
-
-* [General-Plotting](https://github.com/edisonomics/metabolomics_toolbox/wiki/General-Plotting)
-
-* [Plotting-1D](https://github.com/edisonomics/metabolomics_toolbox/wiki/Plotting-1D)
-
-* [Plotting-2D](https://github.com/edisonomics/metabolomics_toolbox/wiki/Plotting-2D)
-
-* [UI-Stuff](https://github.com/edisonomics/metabolomics_toolbox/wiki/UI-Stuff)
-
-* [Spectral simulation](https://github.com/edisonomics/metabolomics_toolbox/wiki/spectral-simulation)
-
-* [Utilities](https://github.com/edisonomics/metabolomics_toolbox/wiki/Utilities)
-
-Toolbox Map:
-
-![Metabolomics toolbox map](https://github.com/edisonomics/metabolomics_toolbox/blob/master/metabolomics_toolbox/docs/images/Toolbox_MainWorkflows_FlowChart_v0.3-01.png)
+Acknowledgments: This wiki project was originally led by Michael T. Judge. The legacy wiki is archived in [here](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki).
