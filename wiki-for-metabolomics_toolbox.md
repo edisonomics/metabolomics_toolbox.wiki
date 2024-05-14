@@ -1,3 +1,5 @@
+Note: This wiki project was originally led by Michael T. Judge. The legacy wiki is archived in [here](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki).
+
 |Category|Available Functions|
 |-|-|
 |[Importing-Data](https://github.com/edisonomics/metabolomics_toolbox/wiki/Importing-Data)|`Load1D` `loadallft` `pipe2matlab` `mnova2matlab` `importMNova` `Load2D`||
@@ -15,5 +17,3 @@
 |[Spectral simulation](https://github.com/edisonomics/metabolomics_toolbox/wiki/spectral-simulation)||
 |[Utilities](https://github.com/edisonomics/metabolomics_toolbox/wiki/Utilities)||
 |[Metabolomics toolbox map](https://github.com/edisonomics/metabolomics_toolbox/blob/master/metabolomics_toolbox/docs/images/)||
-
-Acknowledgments: This wiki project was originally led by Michael T. Judge. The legacy wiki is archived in [here](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki).
