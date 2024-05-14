@@ -1,7 +1,7 @@
 |Category|Available Functions|
 |-|-|
-|[Importing-Data](https://github.com/edisonomics/metabolomics_toolbox/wiki/Importing-Data)|`Load1D` `loadallft` `pipe2matlab` `mnova2matlab` `importMNova` `Setup1D` `Load2D`||
-|[1D-Processing](https://github.com/edisonomics/metabolomics_toolbox/wiki/1D-Processing)|`ref_spectra` `remove_ends`|
+|[Importing-Data](https://github.com/edisonomics/metabolomics_toolbox/wiki/Importing-Data)|`Load1D` `loadallft` `pipe2matlab` `mnova2matlab` `importMNova` `Load2D`||
+|[1D-Processing](https://github.com/edisonomics/metabolomics_toolbox/wiki/1D-Processing)|`Setup1D` `ref_spectra` `remove_ends`|
 |[2D-Processing](https://github.com/edisonomics/metabolomics_toolbox/wiki/2D-Processing)|`vis2D` `ref_spectra2D` `Setup2D` `stackplot` `segment2D` `HATS` `star_align2D`|
 |[Alignment](https://github.com/edisonomics/metabolomics_toolbox/wiki/Alignment)||
 |[Feature-Selection-Extraction](https://github.com/edisonomics/metabolomics_toolbox/wiki/Feature-Selection-Extraction)||
