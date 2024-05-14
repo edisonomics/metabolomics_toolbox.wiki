@@ -2,7 +2,7 @@
 
 [Note: This wiki project was originally led by Michael T. Judge. The legacy wiki is archived in [here](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki).
 
-|Category|Available Functions|
+|Category|Available Base Functions|
 |-|-|
 |[Importing-Data](https://github.com/edisonomics/metabolomics_toolbox/wiki/Importing-Data)|`Load1D` `loadallft` `pipe2matlab` `mnova2matlab` `importMNova` `Load2D`||
 |[1D-Processing](https://github.com/edisonomics/metabolomics_toolbox/wiki/1D-Processing)|`Setup1D` `ref_spectra` `remove_ends`|
