@@ -1,7 +1,5 @@
 ## metabolomics_toolbox wiki
 
-Note: This wiki project was originally led by Michael T. Judge. The legacy wiki is archived in [here](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki).
-
 ### Available Base Functions:
 |Category|1D|2D|
 |-|-|-|
@@ -16,3 +14,5 @@ Note: This wiki project was originally led by Michael T. Judge. The legacy wiki 
 |Group separation|`nipalsPCA` `VisScores` `Visloadings1D`|`nipalsPCA` `VisScores`  |
 |General plotting|`plotr` `displaypeak1D`|`vis2D`  `stackplot` 
 |Compound-ID||
+
+Note: This wiki project was originally led by Michael T. Judge. The legacy wiki is archived in [here](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki).
