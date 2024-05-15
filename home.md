@@ -14,5 +14,5 @@ Note: This wiki project was originally led by Michael T. Judge. The legacy wiki 
 |Normalization|`normcheck` `normalize`||
 |Scaling|`varcheck` `scale`|
 |Group separation|`nipalsPCA` `VisScores` `Visloadings1D`|
-|General plotting|`displaypeak1D`|`vis2D`  `stackplot` 
+|General plotting|`plotr` `displaypeak1D`|`vis2D`  `stackplot` 
 |Compound-ID||
