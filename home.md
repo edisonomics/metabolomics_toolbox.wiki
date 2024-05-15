@@ -5,7 +5,7 @@ Note: This wiki project was originally led by Michael T. Judge. The legacy wiki 
 ### Available Base Functions:
 |Category|1D|2D|
 |-|-|-|
-|Loading data| `Load1D` `loadallft`  `mnova2matlab` `importMNova`|  `Load2D` `pipe2matlab`|
+|Loading data| `Load1D` `loadallft` `pipe2matlab` `mnova2matlab` `importMNova`|  `Load2D` `pipe2matlab`|
 |Formatting data|`Setup1D`|`Setup2D`|
 |Referencing| `ref_spectra` | `ref_spectra2D` |
 |Region removal|`remove_region`||
