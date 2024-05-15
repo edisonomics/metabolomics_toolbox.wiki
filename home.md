@@ -10,7 +10,8 @@
 |Normalization|`normcheck` `normalize`|`normcheck` `normalize`|
 |Scaling|`varcheck` `scale`|`varcheck` `scale`|
 |Group separation|`nipalsPCA` `VisScores` `Visloadings1D`|`nipalsPCA` `VisScores`  |
-|General plotting|`plotr` `displaypeak1D`|`vis2D`  `stackplot` 
 |Compound-ID||
+|General plotting|`plotr` `displaypeak1D`|`vis2D`  `stackplot` 
+
 
 Note: This wiki project was originally led by Michael T. Judge. The legacy wiki is archived in [here](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki).
