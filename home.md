@@ -6,9 +6,8 @@ Note: This wiki project was originally led by Michael T. Judge. The legacy wiki 
 |Category|1D|2D|
 |-|-|-|
 |[Importing-Data](https://github.com/edisonomics/metabolomics_toolbox/wiki/Importing-Data)| `Load1D` `loadallft` `pipe2matlab` `mnova2matlab` `importMNova`|  `Load2D`|
-|[1D-Processing](https://github.com/edisonomics/metabolomics_toolbox/wiki/1D-Processing)|`Setup1D` `ref_spectra` `remove_ends`|
-|[2D-Processing](https://github.com/edisonomics/metabolomics_toolbox/wiki/2D-Processing)|`vis2D` `ref_spectra2D` `Setup2D` `stackplot` `segment2D`|
-|[Alignment](https://github.com/edisonomics/metabolomics_toolbox/wiki/Alignment)|`HATS` `star_align2D`|
+|[Processing](https://github.com/edisonomics/metabolomics_toolbox/wiki/1D-Processing)|`Setup1D` `ref_spectra` `remove_ends`|`vis2D` `ref_spectra2D` `Setup2D` `stackplot` `segment2D`|
+|[Alignment](https://github.com/edisonomics/metabolomics_toolbox/wiki/Alignment)||`HATS` `star_align2D`|
 |[Feature-Selection-Extraction](https://github.com/edisonomics/metabolomics_toolbox/wiki/Feature-Selection-Extraction)||
 |[Group-Separation](https://github.com/edisonomics/metabolomics_toolbox/wiki/Group-Separation)||
 |[Univariate-Statistics](https://github.com/edisonomics/metabolomics_toolbox/wiki/Univariate-Statistics)||
@@ -19,4 +18,3 @@ Note: This wiki project was originally led by Michael T. Judge. The legacy wiki 
 |[UI-Stuff](https://github.com/edisonomics/metabolomics_toolbox/wiki/UI-Stuff)||
 |[Spectral simulation](https://github.com/edisonomics/metabolomics_toolbox/wiki/spectral-simulation)||
 |[Utilities](https://github.com/edisonomics/metabolomics_toolbox/wiki/Utilities)||
-|[Metabolomics toolbox map](https://github.com/edisonomics/metabolomics_toolbox/blob/master/metabolomics_toolbox/docs/images/)||](https://github.com/edisonomics/metabolomics_toolbox/wiki)
