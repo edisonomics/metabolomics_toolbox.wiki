@@ -13,6 +13,6 @@ Note: This wiki project was originally led by Michael T. Judge. The legacy wiki 
 |Binning||`segment2D` `bin2D`|
 |Normalization|`normcheck` `normalize`|`normcheck` `normalize`|
 |Scaling|`varcheck` `scale`|`varcheck` `scale`|
-|Group separation|`nipalsPCA` `VisScores` `Visloadings1D`|`nipalsPCA` |
+|Group separation|`nipalsPCA` `VisScores` `Visloadings1D`|`nipalsPCA` `VisScores`  |
 |General plotting|`plotr` `displaypeak1D`|`vis2D`  `stackplot` 
 |Compound-ID||
