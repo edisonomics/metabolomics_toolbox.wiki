@@ -10,9 +10,9 @@ Note: This wiki project was originally led by Michael T. Judge. The legacy wiki 
 |Referencing| `ref_spectra` | `ref_spectra2D` |
 |Region removal|`remove_region`||
 |Alignment|`guide_align1D`|`HATS` `star_align2D`|
-|Binning||`segment2D`|
-|Normalization|`normcheck` `normalize`||
-|Scaling|`varcheck` `scale`|
-|Group separation|`nipalsPCA` `VisScores` `Visloadings1D`|
+|Binning||`segment2D` `bin2D`|
+|Normalization|`normcheck` `normalize`|`normcheck` `normalize`|
+|Scaling|`varcheck` `scale`|`varcheck` `scale`|
+|Group separation|`nipalsPCA` `VisScores` `Visloadings1D`|`nipalsPCA` |
 |General plotting|`plotr` `displaypeak1D`|`vis2D`  `stackplot` 
 |Compound-ID||
