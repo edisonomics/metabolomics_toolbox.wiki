@@ -5,16 +5,14 @@ Note: This wiki project was originally led by Michael T. Judge. The legacy wiki 
 ### Available Base Functions:
 |Category|1D|2D|
 |-|-|-|
-|[Importing-Data](https://github.com/edisonomics/metabolomics_toolbox/wiki/Importing-Data)| `Load1D` `loadallft` `pipe2matlab` `mnova2matlab` `importMNova`|  `Load2D`|
-|[Processing](https://github.com/edisonomics/metabolomics_toolbox/wiki/1D-Processing)|`Setup1D` `ref_spectra` `remove_ends`|`vis2D` `ref_spectra2D` `Setup2D` `stackplot` `segment2D`|
-|[Alignment](https://github.com/edisonomics/metabolomics_toolbox/wiki/Alignment)||`HATS` `star_align2D`|
-|[Feature-Selection-Extraction](https://github.com/edisonomics/metabolomics_toolbox/wiki/Feature-Selection-Extraction)||
-|[Group-Separation](https://github.com/edisonomics/metabolomics_toolbox/wiki/Group-Separation)||
-|[Univariate-Statistics](https://github.com/edisonomics/metabolomics_toolbox/wiki/Univariate-Statistics)||
-|[Compound-ID](https://github.com/edisonomics/metabolomics_toolbox/wiki/Compound-ID)||
-|[General-Plotting](https://github.com/edisonomics/metabolomics_toolbox/wiki/General-Plotting)||
-|[Plotting-1D](https://github.com/edisonomics/metabolomics_toolbox/wiki/Plotting-1D)||
-|[Plotting-2D](https://github.com/edisonomics/metabolomics_toolbox/wiki/Plotting-2D)||
-|[UI-Stuff](https://github.com/edisonomics/metabolomics_toolbox/wiki/UI-Stuff)||
-|[Spectral simulation](https://github.com/edisonomics/metabolomics_toolbox/wiki/spectral-simulation)||
-|[Utilities](https://github.com/edisonomics/metabolomics_toolbox/wiki/Utilities)||
+|Loading data| `Load1D` `loadallft` `pipe2matlab` `mnova2matlab` `importMNova`|  `Load2D`|
+|Formatting data|`Setup1D`|`Setup2D`|
+|Referencing| `ref_spectra` | `ref_spectra2D` |
+|Region removal|`remove_region`||
+|Alignment|`guide_align1D`|`HATS` `star_align2D`|
+|Binning||`segment2D`|
+|Normalization|`normcheck` `normalize`||
+|Scaling|`varcheck` `scale`|
+|Group separation|`nipalsPCA` `VisScores` `Visloadings1D`|
+|General plotting|`displaypeak1D`|`vis2D`  `stackplot` 
+|Compound-ID||
