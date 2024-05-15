@@ -1,5 +1,3 @@
-## metabolomics_toolbox wiki
-
 ### Available Base Functions:
 |Category|1D|2D|
 |-|-|-|
