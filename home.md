@@ -10,7 +10,8 @@
 |Normalization|`normcheck` `normalize`|`normcheck` `normalize`|
 |Scaling|`varcheck` `scale`|`varcheck` `scale`|
 |Group separation|`nipalsPCA` `VisScores` `Visloadings1D`|`nipalsPCA` `VisScores`  |
-|Compound-ID||
+|Feature extraction||
+|Compound annotation||
 |General plotting|`plotr` `displaypeak1D`|`vis2D`  `stackplot` 
 
 
