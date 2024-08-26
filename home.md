@@ -1,4 +1,7 @@
 ---
+### How to use metabolomics-toolbox:
+We recommend using [NMRbox](https://nmrbox.nmrhub.org/software/metabolomics_toolbox?filter=all~metabolomics#Software%20versions).
+---
 
 ### Available Base Functions:
 |Category|1D|2D|
