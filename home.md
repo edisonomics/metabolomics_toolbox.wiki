@@ -1,3 +1,5 @@
+---
+
 ### Available Base Functions:
 |Category|1D|2D|
 |-|-|-|
@@ -14,5 +16,6 @@
 |Compound annotation||
 |General plotting|`plotr` `displaypeak1D`|`vis2D`  `stackplot` 
 
+---
 
 Note: This wiki project was originally led by Michael T. Judge. The legacy wiki is archived in [here](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki).
