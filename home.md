@@ -1,7 +1,7 @@
 ---
 ### How to use metabolomics-toolbox:
 We recommend using [NMRbox](https://nmrbox.nmrhub.org/software/metabolomics_toolbox?filter=all~metabolomics#Software%20versions).
-To set up the NMRbox environment, refer to instructions for [NMRbox account](https://www.protocols.io/private/636883BB498811EDA7700A58A9FEAC02) and [NMRbox VM](https://www.protocols.io/private/ADF80C6A498C11EDA7700A58A9FEAC02).
+To set up the NMRbox environment, refer to the instructions for [NMRbox account](https://www.protocols.io/private/636883BB498811EDA7700A58A9FEAC02) and [NMRbox VM](https://www.protocols.io/private/ADF80C6A498C11EDA7700A58A9FEAC02).
 
 ---
 
