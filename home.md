@@ -10,10 +10,10 @@ To set up the environment, refer to the instructions for [NMRbox account](https:
 |-|-|-|
 |Loading data| `Load1D` `loadallft` `mnova2matlab` `importMNova`|  `Load2D` `pipe2matlab`|
 |Formatting data|`Setup1D`|`Setup2D`|
-|Referencing| `ref_spectra` | `ref_spectra2D` |
+|Referencing| `reference1D` | `ref_spectra2D` |
 |Region removal|`remove_region`||
 |Alignment|`guide_align1D`|`HATS` `star_align2D`|
-|Binning||`segment2D` `bin2D`|
+|Binning|`opt_bucket`|`segment2D` `bin2D`|
 |Normalization|`normcheck` `normalize`|`normcheck` `normalize`|
 |Scaling|`varcheck` `scale`|`varcheck` `scale`|
 |Group separation|`nipalsPCA` `VisScores` `Visloadings1D`|`nipalsPCA` `VisScores`  |
