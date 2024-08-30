@@ -14,8 +14,8 @@ To set up the environment, refer to the instructions for [NMRbox account](https:
 |Region removal|`remove_region`||
 |Alignment|`guide_align1D`|`HATS` `star_align2D`|
 |Binning|`opt_bucket`|`segment2D` `bin2D`|
-|Normalization|`normcheck` `normalize`|`normcheck` `normalize`|
-|Scaling|`varcheck` `scale`|`varcheck` `scale`|
+|Normalization|`normcheck` `normalizeSamples`|`normcheck` `normalizeSamples`|
+|Scaling|`varcheck` `scaleFeatures`|`varcheck` `scaleFeatures`|
 |Group separation|`nipalsPCA` `VisScores` `Visloadings1D`|`nipalsPCA` `VisScores`  |
 |Feature extraction|`STOCSY`|
 |Compound annotation||
