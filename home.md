@@ -19,7 +19,7 @@ To set up the environment, refer to the instructions for [NMRbox account](https:
 |Group separation|`nipalsPCA` `VisScores` `plsCV` `VisLoadPeaklist`|`nipalsPCA` `VisScores`  |
 |Feature extraction|`STOCSY` `MultiSTOCSY`|
 |Compound annotation|`makeDatabaseInput`|
-|General plotting|`plotr` `displaypeak1D`|`vis2D`  `stackplot` 
+|General plotting|`plotr` `displaypeak1D` `displaySpectra3D`|`vis2D`  `stackplot` 
 
 ---
 
