@@ -16,7 +16,7 @@ To set up the environment, refer to the instructions for [NMRbox account](https:
 |Binning|`opt_bucket`|`segment2D` `bin2D`|
 |Normalization|`normcheck` `normalizeSamples`|`normcheck` `normalizeSamples`|
 |Scaling|`varcheck` `scaleFeatures`|`varcheck` `scaleFeatures`|
-|Group separation|`nipalsPCA` `VisScores` `Visloadings1D`|`nipalsPCA` `VisScores`  |
+|Group separation|`nipalsPCA` `VisScores` 'PLS' `VisLoadPeaklist`|`nipalsPCA` `VisScores`  |
 |Feature extraction|`STOCSY`|
 |Compound annotation||
 |General plotting|`plotr` `displaypeak1D`|`vis2D`  `stackplot` 
