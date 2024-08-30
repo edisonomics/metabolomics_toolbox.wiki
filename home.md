@@ -17,7 +17,7 @@ To set up the environment, refer to the instructions for [NMRbox account](https:
 |Normalization|`normcheck` `normalizeSamples`|`normcheck` `normalizeSamples`|
 |Scaling|`varcheck` `scaleFeatures`|`varcheck` `scaleFeatures`|
 |Group separation|`nipalsPCA` `VisScores` `plsCV` `VisLoadPeaklist`|`nipalsPCA` `VisScores`  |
-|Feature extraction|`STOCSY`|
+|Feature extraction|`STOCSY` `MultiSTOCSY`|
 |Compound annotation||
 |General plotting|`plotr` `displaypeak1D`|`vis2D`  `stackplot` 
 
