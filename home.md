@@ -8,19 +8,19 @@ To set up the environment, refer to the instructions for [NMRbox account](https:
 ### Available Base Functions:
 |Category|1D|2D|
 |-|-|-|
-|Loading data| `load1DTopspin` `load1DPipe` `mnova2matlab` `importMNova`|  `**Load2D**` `pipe2matlab`|
-|Formatting data|`Setup1D`|`**Setup2D**`|
-|Referencing| `**reference1D**` | `**ref_spectra2D**` |
+|Loading data| `load1DTopspin` `load1DPipe` `mnova2matlab` `importMNova`|  `Load2D` `pipe2matlab`|
+|Formatting data|`Setup1D`|`Setup2D`|
+|Referencing| `**reference1D**` | `ref_spectra2D` |
 |Reference deconvolution|`xxxxx`|
 |Region removal|`remove_region`||
-|Alignment|`guide_align1D`|`**HATS**` `**star_align2**D`|
+|Alignment|`guide_align1D`|`HATS` `star_align2D`|
 |Binning|`opt_bucket`|`segment2D` `bin2D`|
 |Normalization|`normcheck` `normalizeSamples`|`normcheck` `normalizeSamples`|
 |Scaling|`varcheck` `scaleFeatures`|`varcheck` `scaleFeatures`|
 |Group separation|`nipalsPCA` `VisScores` `plsCV` `visLoadPeaklist`|`nipalsPCA` `VisScores`  |
 |Feature extraction|`STOCSY` `multiSTOCSY`|
 |Compound annotation|`makeDatabaseInput`|
-|General plotting|`plotr` `displaypeak1D` `displaySpectra3D`|`**vis2D**`  `**stackplot**` 
+|General plotting|`plotr` `displaypeak1D` `displaySpectra3D`|`vis2D`  `stackplot` 
 
 ---
 
