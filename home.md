@@ -11,7 +11,7 @@ To set up the environment, refer to the instructions for [NMRbox account](https:
 |Loading data| `load1DTopspin` `load1DPipe` `mnova2matlab` `importMNova`|  `Load2D` `pipe2matlab`|
 |Formatting data|`Setup1D`|`Setup2D`|
 |Referencing| `**reference1D**` | `ref_spectra2D` |
-|Reference deconvolution|`xxxxx`|
+|Reference deconvolution|`referenceDevonvoluteFT1`|
 |Region removal|`remove_region`||
 |Alignment|`guide_align1D`|`HATS` `star_align2D`|
 |Binning|`opt_bucket`|`segment2D` `bin2D`|
