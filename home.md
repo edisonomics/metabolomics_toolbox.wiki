@@ -5,7 +5,7 @@ To set up the environment, refer to the instructions for [NMRbox account](https:
 
 ---
 
-### Available Base Functions:
+### Available base functions:
 |Category|1D|2D|
 |-|-|-|
 |Loading data| `load1DTopspin` `load1DPipe` `mnova2matlab` `importMNova`|  `Load2D` `pipe2matlab`|
